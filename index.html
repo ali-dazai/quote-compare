@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote Compare demo</title>
+<meta name="description" content="Supplier quotations in any format compared like for like, with every number traced to its source text.">
+<style>
+  body { margin: 0; background: #f8fafc; color: #0f172a; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 56px; }
+  h1 { margin: 0 0 6px; font-size: 30px; }
+  p { margin: 0 0 18px; color: #334155; max-width: 760px; }
+  video { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 28px rgba(15, 23, 42, .18); background: #000; }
+  .links { margin-top: 18px; font-size: 15px; }
+  a { color: #1f3864; font-weight: 600; }
+  small { display: block; margin-top: 14px; color: #64748b; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quote Compare</h1>
+  <p>Five supplier quotes for one steel RFQ, in five formats (PDF, per-kg with VAT, USD CIF, a scanned letter,
+     an email), turned into one like-for-like comparison. An LLM copies each value with the exact text it came
+     from; code checks that text and does all the arithmetic.</p>
+  <video controls preload="metadata" poster="poster.jpg">
+    <source src="demo.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="demo.mp4">Download it</a>.
+  </video>
+  <div class="links"><a href="https://github.com/ali-dazai/quote-compare">Source code and results on GitHub</a></div>
+  <small>All companies, documents and prices in the demo are fictional. No sound; captions explain each step.</small>
+</main>
+</body>
+</html>
