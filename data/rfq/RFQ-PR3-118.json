@@ -1,0 +1,86 @@
+{
+  "rfq_ref": "RFQ-PR3-118",
+  "rfq_date": "2026-11-16",
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "Steel plate 10 mm, 2500 x 6000 mm",
+      "grade": "S355JR",
+      "standard": "EN 10025-2",
+      "quantity": 12,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 2,
+      "description": "Steel plate 20 mm, 2500 x 6000 mm",
+      "grade": "S355JR",
+      "standard": "EN 10025-2",
+      "quantity": 8,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300 beam, 12 m lengths",
+      "grade": "S275JR",
+      "standard": "EN 10025-2",
+      "quantity": 15,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200 column, 12 m lengths",
+      "grade": "S355JR",
+      "standard": "EN 10025-2",
+      "quantity": 10,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150 x 100 x 6 mm, 12 m lengths",
+      "grade": "S355J2H",
+      "standard": "EN 10219",
+      "quantity": 4,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 6,
+      "description": "Equal angle L 75 x 75 x 8 mm, 6 m lengths",
+      "grade": "S275JR",
+      "standard": "EN 10025-2",
+      "quantity": 3,
+      "unit": "MT"
+    },
+    {
+      "rfq_line": 7,
+      "description": "Hex bolt M20 x 80, grade 8.8, HDG, with nut and 2 washers",
+      "grade": "8.8",
+      "standard": "ISO 4014",
+      "quantity": 2000,
+      "unit": "pcs"
+    },
+    {
+      "rfq_line": 8,
+      "description": "Hex bolt M16 x 60, grade 8.8, HDG, with nut and 2 washers",
+      "grade": "8.8",
+      "standard": "ISO 4014",
+      "quantity": 1500,
+      "unit": "pcs"
+    },
+    {
+      "rfq_line": 9,
+      "description": "Zinc-rich epoxy primer, 75 micron DFT",
+      "grade": "-",
+      "standard": "-",
+      "quantity": 400,
+      "unit": "L"
+    },
+    {
+      "rfq_line": 10,
+      "description": "Polyurethane topcoat, RAL 7035",
+      "grade": "-",
+      "standard": "-",
+      "quantity": 300,
+      "unit": "L"
+    }
+  ]
+}

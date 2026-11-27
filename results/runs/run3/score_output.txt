@@ -1,0 +1,9 @@
+dev_A_to_D   301/301 fields = 100.0%
+holdout_E    49/49 fields = 100.0%
+all          350/350 fields = 100.0%
+  A (pdf): 77/77  source check {'verified': 79}
+  B (pdf): 70/70  source check {'verified': 71}
+  C (pdf): 77/77  source check {'verified': 79}
+  D (scan): 77/77  source check {'verified': 81, 'not_found': 2}
+  E (text): 49/49  source check {'verified': 45}
+end to end: {'winners_matching_answer_key': 10, 'lines': 10, 'flags_matching_answer_key': True}

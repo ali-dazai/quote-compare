@@ -1,0 +1,386 @@
+{
+  "supplier": {
+    "value": "Sandstone Metal Supplies L.L.C",
+    "source_text": "Sandstone Metal Supplies L.L.C"
+  },
+  "quote_ref": {
+    "value": "SMS-2611-093",
+    "source_text": "SMS-2611-093"
+  },
+  "quote_date": {
+    "value": "2026-11-19",
+    "source_text": "Date: 19/11/2026"
+  },
+  "currency": {
+    "value": "AED",
+    "source_text": "Rate (AED)"
+  },
+  "vat_treatment": {
+    "value": "included",
+    "source_text": "All prices inclusive of 5% VAT."
+  },
+  "discount_pct": {
+    "value": 0,
+    "source_text": null
+  },
+  "validity_days": {
+    "value": 14,
+    "source_text": "Validity: 14 days"
+  },
+  "incoterm": {
+    "value": "ex-warehouse Al Quoz",
+    "source_text": "ex-warehouse Al Quoz"
+  },
+  "delivery": {
+    "value": "3 weeks, ex-warehouse Al Quoz",
+    "source_text": "Delivery: 3 weeks, ex-warehouse Al Quoz"
+  },
+  "payment_terms": {
+    "value": "30 days from invoice",
+    "source_text": "Payment: 30 days from invoice"
+  },
+  "lines": [
+    {
+      "rfq_line": {
+        "value": 1,
+        "source_text": "1 MS Plate S355JR 10mm 2500x6000 12,000 kg 3.234 38,808.00"
+      },
+      "description": {
+        "value": "MS Plate S355JR 10mm 2500x6000",
+        "source_text": "MS Plate S355JR 10mm 2500x6000"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 12000,
+        "source_text": "12,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.234,
+        "source_text": "3.234"
+      },
+      "line_total_printed": {
+        "value": 38808.0,
+        "source_text": "38,808.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 2,
+        "source_text": "2 MS Plate S355JR 20mm 2500x6000 8,000 kg 3.297 26,376.00"
+      },
+      "description": {
+        "value": "MS Plate S355JR 20mm 2500x6000",
+        "source_text": "MS Plate S355JR 20mm 2500x6000"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 8000,
+        "source_text": "8,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.297,
+        "source_text": "3.297"
+      },
+      "line_total_printed": {
+        "value": 26376.0,
+        "source_text": "26,376.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 3,
+        "source_text": "3 IPE 300 S275JR x 12M 15,000 kg 3.213 48,195.00"
+      },
+      "description": {
+        "value": "IPE 300 S275JR x 12M",
+        "source_text": "IPE 300 S275JR x 12M"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 15000,
+        "source_text": "15,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.213,
+        "source_text": "3.213"
+      },
+      "line_total_printed": {
+        "value": 48195.0,
+        "source_text": "48,195.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 4,
+        "source_text": "4 HEA 200 S355JR x 12M 10,000 kg 3.455 35,450.00"
+      },
+      "description": {
+        "value": "HEA 200 S355JR x 12M",
+        "source_text": "HEA 200 S355JR x 12M"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 10000,
+        "source_text": "10,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.455,
+        "source_text": "3.455"
+      },
+      "line_total_printed": {
+        "value": 35450.0,
+        "source_text": "35,450.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 5,
+        "source_text": "5 RHS 150x100x6 S355J2H x 12M 4,000 kg 4.043 16,172.00"
+      },
+      "description": {
+        "value": "RHS 150x100x6 S355J2H x 12M",
+        "source_text": "RHS 150x100x6 S355J2H x 12M"
+      },
+      "grade": {
+        "value": "S355J2H",
+        "source_text": "S355J2H"
+      },
+      "quantity": {
+        "value": 4000,
+        "source_text": "4,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 4.043,
+        "source_text": "4.043"
+      },
+      "line_total_printed": {
+        "value": 16172.0,
+        "source_text": "16,172.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 6,
+        "source_text": "6 Angle 75x75x8 S275JR x 6M 3,000 kg 3.192 9,576.00"
+      },
+      "description": {
+        "value": "Angle 75x75x8 S275JR x 6M",
+        "source_text": "Angle 75x75x8 S275JR x 6M"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 3000,
+        "source_text": "3,000"
+      },
+      "unit": {
+        "value": "kg",
+        "source_text": "kg"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.192,
+        "source_text": "3.192"
+      },
+      "line_total_printed": {
+        "value": 9576.0,
+        "source_text": "9,576.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 7,
+        "source_text": "7 HDG Bolt M20x80 8.8 c/w nut + 2 washers 2,000 pcs 3.465 6,930.00"
+      },
+      "description": {
+        "value": "HDG Bolt M20x80 8.8 c/w nut + 2 washers",
+        "source_text": "HDG Bolt M20x80 8.8 c/w nut + 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 2000,
+        "source_text": "2,000"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.465,
+        "source_text": "3.465"
+      },
+      "line_total_printed": {
+        "value": 6930.0,
+        "source_text": "6,930.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 8,
+        "source_text": "8 HDG Bolt M16x60 8.8 c/w nut + 2 washers 1,500 pcs 2.205 3,307.50"
+      },
+      "description": {
+        "value": "HDG Bolt M16x60 8.8 c/w nut + 2 washers",
+        "source_text": "HDG Bolt M16x60 8.8 c/w nut + 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 1500,
+        "source_text": "1,500"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 2.205,
+        "source_text": "2.205"
+      },
+      "line_total_printed": {
+        "value": 3307.5,
+        "source_text": "3,307.50"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 9,
+        "source_text": "9 Zinc rich epoxy primer 400 ltr 30.450 12,180.00"
+      },
+      "description": {
+        "value": "Zinc rich epoxy primer",
+        "source_text": "Zinc rich epoxy primer"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": null
+      },
+      "quantity": {
+        "value": 400,
+        "source_text": "400"
+      },
+      "unit": {
+        "value": "ltr",
+        "source_text": "ltr"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 30.45,
+        "source_text": "30.450"
+      },
+      "line_total_printed": {
+        "value": 12180.0,
+        "source_text": "12,180.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    }
+  ]
+}

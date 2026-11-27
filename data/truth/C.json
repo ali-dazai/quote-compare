@@ -1,0 +1,147 @@
+{
+  "id": "C",
+  "supplier": "Delmar Steel Exports Pvt Ltd",
+  "file": "quotes/C_delmar.pdf",
+  "quote_ref": "DSE/EXP/2026/0815",
+  "quote_date": "2026-11-17",
+  "currency": "USD",
+  "vat_treatment": "not_applicable",
+  "discount_pct": 0,
+  "validity_days": 10,
+  "delivery": "6-8 weeks from advance payment",
+  "payment_terms": "30% advance, 70% against bill of lading",
+  "incoterm": "CIF Jebel Ali",
+  "notes": [
+    "Item 3 offered in S235JR (equivalent available on request).",
+    "Customs duty and import VAT for buyer's account."
+  ],
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "HR plate S355JR, 10 x 2500 x 6000",
+      "grade": "S355JR",
+      "quantity": 12,
+      "unit": "t",
+      "unit_price": 830.0,
+      "line_total_printed": 9960.0,
+      "line_total_correct": 9960.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 2,
+      "description": "HR plate S355JR, 20 x 2500 x 6000",
+      "grade": "S355JR",
+      "quantity": 8,
+      "unit": "t",
+      "unit_price": 845.0,
+      "line_total_printed": 6760.0,
+      "line_total_correct": 6760.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300, 12 m",
+      "grade": "S235JR",
+      "quantity": 15,
+      "unit": "t",
+      "unit_price": 800.0,
+      "line_total_printed": 12000.0,
+      "line_total_correct": 12000.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200, 12 m",
+      "grade": "S355JR",
+      "quantity": 10,
+      "unit": "t",
+      "unit_price": 880.0,
+      "line_total_printed": 8800.0,
+      "line_total_correct": 8800.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150x100x6, 12 m",
+      "grade": "S355J2H",
+      "quantity": 4,
+      "unit": "t",
+      "unit_price": 1020.0,
+      "line_total_printed": 4080.0,
+      "line_total_correct": 4080.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 6,
+      "description": "Angle 75x75x8, 6 m",
+      "grade": "S275JR",
+      "quantity": 3,
+      "unit": "t",
+      "unit_price": 815.0,
+      "line_total_printed": 2445.0,
+      "line_total_correct": 2445.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 7,
+      "description": "Bolt M20x80 gr 8.8 HDG + nut + 2 washers",
+      "grade": "8.8",
+      "quantity": 2000,
+      "unit": "pcs",
+      "unit_price": 0.86,
+      "line_total_printed": 1720.0,
+      "line_total_correct": 1720.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 8,
+      "description": "Bolt M16x60 gr 8.8 HDG + nut + 2 washers",
+      "grade": "8.8",
+      "quantity": 1500,
+      "unit": "pcs",
+      "unit_price": 0.55,
+      "line_total_printed": 825.0,
+      "line_total_correct": 825.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 9,
+      "description": "Epoxy zinc-rich primer",
+      "grade": "-",
+      "quantity": 400,
+      "unit": "L",
+      "unit_price": 7.0,
+      "line_total_printed": 2800.0,
+      "line_total_correct": 2800.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 10,
+      "description": "PU topcoat RAL 7035",
+      "grade": "-",
+      "quantity": 300,
+      "unit": "L",
+      "unit_price": 9.0,
+      "line_total_printed": 2700.0,
+      "line_total_correct": 2700.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    }
+  ],
+  "printed_totals": {
+    "subtotal": 52090.0,
+    "discount": 0.0,
+    "net": 52090.0,
+    "vat": 0.0,
+    "grand_total": 52090.0
+  }
+}

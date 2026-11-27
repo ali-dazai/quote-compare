@@ -1,0 +1,424 @@
+{
+  "supplier": {
+    "value": "Northwind Steel Trading LLC",
+    "source_text": "Northwind Steel Trading LLC"
+  },
+  "quote_ref": {
+    "value": "NST/Q/26/4471",
+    "source_text": "NST/Q/26/4471"
+  },
+  "quote_date": {
+    "value": "2026-11-18",
+    "source_text": "18 Nov 2026"
+  },
+  "currency": {
+    "value": "AED",
+    "source_text": "Currency AED"
+  },
+  "vat_treatment": {
+    "value": "excluded",
+    "source_text": "prices exclude VAT"
+  },
+  "discount_pct": {
+    "value": 0,
+    "source_text": null
+  },
+  "validity_days": {
+    "value": 30,
+    "source_text": "Validity: 30 days from quotation date"
+  },
+  "incoterm": {
+    "value": "delivered to site, Jebel Ali",
+    "source_text": "delivered to site, Jebel Ali"
+  },
+  "delivery": {
+    "value": "2 weeks from PO",
+    "source_text": "2 weeks from PO"
+  },
+  "payment_terms": {
+    "value": "60 days PDC",
+    "source_text": "60 days PDC"
+  },
+  "lines": [
+    {
+      "rfq_line": {
+        "value": 1,
+        "source_text": "1 Steel plate 10 mm, 2500 x 6000 mm"
+      },
+      "description": {
+        "value": "Steel plate 10 mm, 2500 x 6000 mm",
+        "source_text": "Steel plate 10 mm, 2500 x 6000 mm"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "Grade S355JR"
+      },
+      "quantity": {
+        "value": 12,
+        "source_text": "12"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3150.0,
+        "source_text": "3,150.00"
+      },
+      "line_total_printed": {
+        "value": 37800.0,
+        "source_text": "37,800.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 2,
+        "source_text": "2 Steel plate 20 mm, 2500 x 6000 mm"
+      },
+      "description": {
+        "value": "Steel plate 20 mm, 2500 x 6000 mm",
+        "source_text": "Steel plate 20 mm, 2500 x 6000 mm"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "Grade S355JR"
+      },
+      "quantity": {
+        "value": 8,
+        "source_text": "8"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3200.0,
+        "source_text": "3,200.00"
+      },
+      "line_total_printed": {
+        "value": 25600.0,
+        "source_text": "25,600.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 3,
+        "source_text": "3 IPE 300 beam, 12 m lengths"
+      },
+      "description": {
+        "value": "IPE 300 beam, 12 m lengths",
+        "source_text": "IPE 300 beam, 12 m lengths"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "Grade S275JR"
+      },
+      "quantity": {
+        "value": 15,
+        "source_text": "15"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3050.0,
+        "source_text": "3,050.00"
+      },
+      "line_total_printed": {
+        "value": 45750.0,
+        "source_text": "45,750.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 4,
+        "source_text": "4 HEA 200 column, 12 m lengths"
+      },
+      "description": {
+        "value": "HEA 200 column, 12 m lengths",
+        "source_text": "HEA 200 column, 12 m lengths"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "Grade S355JR"
+      },
+      "quantity": {
+        "value": 10,
+        "source_text": "10"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3300.0,
+        "source_text": "3,300.00"
+      },
+      "line_total_printed": {
+        "value": 33000.0,
+        "source_text": "33,000.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 5,
+        "source_text": "5 RHS 150 x 100 x 6 mm, 12 m lengths"
+      },
+      "description": {
+        "value": "RHS 150 x 100 x 6 mm, 12 m lengths",
+        "source_text": "RHS 150 x 100 x 6 mm, 12 m lengths"
+      },
+      "grade": {
+        "value": "S355J2H",
+        "source_text": "Grade S355J2H"
+      },
+      "quantity": {
+        "value": 4,
+        "source_text": "4"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3780.0,
+        "source_text": "3,780.00"
+      },
+      "line_total_printed": {
+        "value": 15120.0,
+        "source_text": "15,120.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 6,
+        "source_text": "6 Equal angle L 75 x 75 x 8 mm, 6 m lengths"
+      },
+      "description": {
+        "value": "Equal angle L 75 x 75 x 8 mm, 6 m lengths",
+        "source_text": "Equal angle L 75 x 75 x 8 mm, 6 m lengths"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "Grade S275JR"
+      },
+      "quantity": {
+        "value": 3,
+        "source_text": "3"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3100.0,
+        "source_text": "3,100.00"
+      },
+      "line_total_printed": {
+        "value": 9300.0,
+        "source_text": "9,300.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 7,
+        "source_text": "7 Hex bolt M20 x 80, grade 8.8, HDG, with nut and 2 washers"
+      },
+      "description": {
+        "value": "Hex bolt M20 x 80, grade 8.8, HDG, with nut and 2 washers",
+        "source_text": "Hex bolt M20 x 80, grade 8.8, HDG, with nut and 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "Grade 8.8"
+      },
+      "quantity": {
+        "value": 2000,
+        "source_text": "2,000"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3.2,
+        "source_text": "3.20"
+      },
+      "line_total_printed": {
+        "value": 6400.0,
+        "source_text": "6,400.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 8,
+        "source_text": "8 Hex bolt M16 x 60, grade 8.8, HDG, with nut and 2 washers"
+      },
+      "description": {
+        "value": "Hex bolt M16 x 60, grade 8.8, HDG, with nut and 2 washers",
+        "source_text": "Hex bolt M16 x 60, grade 8.8, HDG, with nut and 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "Grade 8.8"
+      },
+      "quantity": {
+        "value": 1500,
+        "source_text": "1,500"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 2.1,
+        "source_text": "2.10"
+      },
+      "line_total_printed": {
+        "value": 3150.0,
+        "source_text": "3,150.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 9,
+        "source_text": "9 Zinc-rich epoxy primer, 75 micron DFT"
+      },
+      "description": {
+        "value": "Zinc-rich epoxy primer, 75 micron DFT",
+        "source_text": "Zinc-rich epoxy primer, 75 micron DFT"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": "Grade -"
+      },
+      "quantity": {
+        "value": 400,
+        "source_text": "400"
+      },
+      "unit": {
+        "value": "L",
+        "source_text": "L"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 27.5,
+        "source_text": "27.50"
+      },
+      "line_total_printed": {
+        "value": 11000.0,
+        "source_text": "11,000.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 10,
+        "source_text": "10 Polyurethane topcoat, RAL 7035"
+      },
+      "description": {
+        "value": "Polyurethane topcoat, RAL 7035",
+        "source_text": "Polyurethane topcoat, RAL 7035"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": "Grade -"
+      },
+      "quantity": {
+        "value": 300,
+        "source_text": "300"
+      },
+      "unit": {
+        "value": "L",
+        "source_text": "L"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 34.0,
+        "source_text": "34.00"
+      },
+      "line_total_printed": {
+        "value": 10200.0,
+        "source_text": "10,200.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    }
+  ]
+}

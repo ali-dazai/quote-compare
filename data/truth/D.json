@@ -1,0 +1,146 @@
+{
+  "id": "D",
+  "supplier": "Falcon Ridge Industrial Supplies LLC",
+  "file": "quotes/D_falconridge_scanned.pdf",
+  "quote_ref": "FR/2026/1187",
+  "quote_date": "2026-11-20",
+  "currency": "AED",
+  "vat_treatment": "excluded",
+  "discount_pct": 3,
+  "validity_days": 21,
+  "delivery": "Ex-stock, 1 week (item 5: 6 weeks)",
+  "payment_terms": "45 days",
+  "incoterm": "Delivered to site, Jebel Ali",
+  "notes": [
+    "Special discount 3% on subtotal."
+  ],
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "Plate 10mm S355JR (2500x6000)",
+      "grade": "S355JR",
+      "quantity": 12,
+      "unit": "MT",
+      "unit_price": 3200.0,
+      "line_total_printed": 38400.0,
+      "line_total_correct": 38400.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 2,
+      "description": "Plate 20mm S355JR (2500x6000)",
+      "grade": "S355JR",
+      "quantity": 8,
+      "unit": "MT",
+      "unit_price": 3260.0,
+      "line_total_printed": 26080.0,
+      "line_total_correct": 26080.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300 S275JR 12m",
+      "grade": "S275JR",
+      "quantity": 15,
+      "unit": "MT",
+      "unit_price": 3080.0,
+      "line_total_printed": 46200.0,
+      "line_total_correct": 46200.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200 S355JR 12m",
+      "grade": "S355JR",
+      "quantity": 10,
+      "unit": "MT",
+      "unit_price": 3350.0,
+      "line_total_printed": 33500.0,
+      "line_total_correct": 33500.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150x100x6 S355J2H 12m",
+      "grade": "S355J2H",
+      "quantity": 4,
+      "unit": "MT",
+      "unit_price": 3950.0,
+      "line_total_printed": 15800.0,
+      "line_total_correct": 15800.0,
+      "lead_time": "6 weeks",
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 6,
+      "description": "Angle 75x75x8 S275JR 6m",
+      "grade": "S275JR",
+      "quantity": 3,
+      "unit": "MT",
+      "unit_price": 3150.0,
+      "line_total_printed": 9450.0,
+      "line_total_correct": 9450.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 7,
+      "description": "Bolt set M20x80 8.8 HDG (box of 50)",
+      "grade": "8.8",
+      "quantity": 40,
+      "unit": "box",
+      "unit_price": 160.0,
+      "line_total_printed": 6400.0,
+      "line_total_correct": 6400.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 50
+    },
+    {
+      "rfq_line": 8,
+      "description": "Bolt set M16x60 8.8 HDG (box of 50)",
+      "grade": "8.8",
+      "quantity": 30,
+      "unit": "box",
+      "unit_price": 105.0,
+      "line_total_printed": 3150.0,
+      "line_total_correct": 3150.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 50
+    },
+    {
+      "rfq_line": 9,
+      "description": "Zinc rich epoxy primer (20 L drum)",
+      "grade": "-",
+      "quantity": 20,
+      "unit": "drum",
+      "unit_price": 560.0,
+      "line_total_printed": 11200.0,
+      "line_total_correct": 11200.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 20
+    },
+    {
+      "rfq_line": 10,
+      "description": "PU topcoat RAL 7035 (20 L drum)",
+      "grade": "-",
+      "quantity": 15,
+      "unit": "drum",
+      "unit_price": 700.0,
+      "line_total_printed": 10500.0,
+      "line_total_correct": 10500.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 20
+    }
+  ],
+  "printed_totals": {
+    "subtotal": 200680.0,
+    "discount": 6020.4,
+    "net": 194659.6,
+    "vat": 9732.98,
+    "grand_total": 204392.58
+  }
+}

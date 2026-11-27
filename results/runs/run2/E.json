@@ -1,0 +1,272 @@
+{
+  "supplier": {
+    "value": "Meridian Steel & Coatings Trading LLC",
+    "source_text": "Meridian Steel & Coatings Trading LLC"
+  },
+  "quote_ref": {
+    "value": "MSC-Q-7719",
+    "source_text": "MSC-Q-7719"
+  },
+  "quote_date": {
+    "value": "2026-11-21",
+    "source_text": "21 Nov 2026"
+  },
+  "currency": {
+    "value": "AED",
+    "source_text": "AED per MT"
+  },
+  "vat_treatment": {
+    "value": "excluded",
+    "source_text": "excluding VAT"
+  },
+  "discount_pct": {
+    "value": 0,
+    "source_text": null
+  },
+  "validity_days": {
+    "value": 7,
+    "source_text": "Offer valid 7 days"
+  },
+  "incoterm": {
+    "value": "to your yard in Jebel Ali",
+    "source_text": "to your yard in Jebel Ali"
+  },
+  "delivery": {
+    "value": "4 weeks",
+    "source_text": "Delivery 4 weeks to your yard in Jebel Ali"
+  },
+  "payment_terms": {
+    "value": "45 days",
+    "source_text": "Payment 45 days"
+  },
+  "lines": [
+    {
+      "rfq_line": {
+        "value": 1,
+        "source_text": "10mm S355JR plate"
+      },
+      "description": {
+        "value": "10mm S355JR plate",
+        "source_text": "10mm S355JR plate"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 12,
+        "source_text": "12 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3120.0,
+        "source_text": "3,120.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 2,
+        "source_text": "20mm S355JR plate"
+      },
+      "description": {
+        "value": "20mm S355JR plate",
+        "source_text": "20mm S355JR plate"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 8,
+        "source_text": "8 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3180.0,
+        "source_text": "3,180.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 3,
+        "source_text": "IPE300 S275JR"
+      },
+      "description": {
+        "value": "IPE300 S275JR",
+        "source_text": "IPE300 S275JR"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 15,
+        "source_text": "15 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3020.0,
+        "source_text": "3,020.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 4,
+        "source_text": "HEA200 S355JR"
+      },
+      "description": {
+        "value": "HEA200 S355JR",
+        "source_text": "HEA200 S355JR"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 10,
+        "source_text": "10 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3280.0,
+        "source_text": "3,280.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 5,
+        "source_text": "RHS 150x100x6 S355J2H"
+      },
+      "description": {
+        "value": "RHS 150x100x6 S355J2H",
+        "source_text": "RHS 150x100x6 S355J2H"
+      },
+      "grade": {
+        "value": "S355J2H",
+        "source_text": "S355J2H"
+      },
+      "quantity": {
+        "value": 4,
+        "source_text": "4 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3880.0,
+        "source_text": "3,880.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 6,
+        "source_text": "L75x75x8 S275JR"
+      },
+      "description": {
+        "value": "L75x75x8 S275JR",
+        "source_text": "L75x75x8 S275JR"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 3,
+        "source_text": "3 MT"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3080.0,
+        "source_text": "3,080.00"
+      },
+      "line_total_printed": {
+        "value": null,
+        "source_text": null
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    }
+  ]
+}

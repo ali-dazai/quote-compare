@@ -1,0 +1,428 @@
+{
+  "rfq_ref": "RFQ-PR3-118",
+  "rules": {
+    "usd_to_aed": 3.6725,
+    "vat_rate": 0.05,
+    "min_validity_days": 14,
+    "normalised_price": "AED per RFQ unit, excluding VAT, after any quote-level discount, rounded to 2 dp",
+    "compliant": "offered grade equals the RFQ grade (or RFQ grade is '-')",
+    "landed_price": "CIF quotes get 5% customs duty added; the winner is the cheapest compliant landed price"
+  },
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "Steel plate 10 mm, 2500 x 6000 mm",
+      "required_grade": "S355JR",
+      "quantity": 12,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3150.0,
+          "landed_aed_per_unit": 3150.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3080.0,
+          "landed_aed_per_unit": 3080.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 3048.18,
+          "landed_aed_per_unit": 3200.59,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3104.0,
+          "landed_aed_per_unit": 3104.0,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3120.0,
+          "landed_aed_per_unit": 3120.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "B",
+      "cheapest_compliant_excluding_holdout": "B",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 2,
+      "description": "Steel plate 20 mm, 2500 x 6000 mm",
+      "required_grade": "S355JR",
+      "quantity": 8,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3200.0,
+          "landed_aed_per_unit": 3200.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3140.0,
+          "landed_aed_per_unit": 3140.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 3103.26,
+          "landed_aed_per_unit": 3258.42,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3162.2,
+          "landed_aed_per_unit": 3162.2,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3180.0,
+          "landed_aed_per_unit": 3180.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "B",
+      "cheapest_compliant_excluding_holdout": "B",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300 beam, 12 m lengths",
+      "required_grade": "S275JR",
+      "quantity": 15,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3050.0,
+          "landed_aed_per_unit": 3050.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3060.0,
+          "landed_aed_per_unit": 3060.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 2938.0,
+          "landed_aed_per_unit": 3084.9,
+          "compliant": false
+        },
+        "D": {
+          "aed_per_unit": 2987.6,
+          "landed_aed_per_unit": 2987.6,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3020.0,
+          "landed_aed_per_unit": 3020.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "D",
+      "cheapest_compliant_excluding_holdout": "D",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200 column, 12 m lengths",
+      "required_grade": "S355JR",
+      "quantity": 10,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3300.0,
+          "landed_aed_per_unit": 3300.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3290.48,
+          "landed_aed_per_unit": 3290.48,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 3231.8,
+          "landed_aed_per_unit": 3393.39,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3249.5,
+          "landed_aed_per_unit": 3249.5,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3280.0,
+          "landed_aed_per_unit": 3280.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "D",
+      "cheapest_compliant_excluding_holdout": "D",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150 x 100 x 6 mm, 12 m lengths",
+      "required_grade": "S355J2H",
+      "quantity": 4,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3780.0,
+          "landed_aed_per_unit": 3780.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3850.48,
+          "landed_aed_per_unit": 3850.48,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 3745.95,
+          "landed_aed_per_unit": 3933.25,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3831.5,
+          "landed_aed_per_unit": 3831.5,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3880.0,
+          "landed_aed_per_unit": 3880.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "A",
+      "cheapest_compliant_excluding_holdout": "A",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 6,
+      "description": "Equal angle L 75 x 75 x 8 mm, 6 m lengths",
+      "required_grade": "S275JR",
+      "quantity": 3,
+      "unit": "MT",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3100.0,
+          "landed_aed_per_unit": 3100.0,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3040.0,
+          "landed_aed_per_unit": 3040.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 2993.09,
+          "landed_aed_per_unit": 3142.74,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3055.5,
+          "landed_aed_per_unit": 3055.5,
+          "compliant": true
+        },
+        "E": {
+          "aed_per_unit": 3080.0,
+          "landed_aed_per_unit": 3080.0,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "B",
+      "cheapest_compliant_excluding_holdout": "B",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 7,
+      "description": "Hex bolt M20 x 80, grade 8.8, HDG, with nut and 2 washers",
+      "required_grade": "8.8",
+      "quantity": 2000,
+      "unit": "pcs",
+      "offers": {
+        "A": {
+          "aed_per_unit": 3.2,
+          "landed_aed_per_unit": 3.2,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 3.3,
+          "landed_aed_per_unit": 3.3,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 3.16,
+          "landed_aed_per_unit": 3.32,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 3.1,
+          "landed_aed_per_unit": 3.1,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "D",
+      "cheapest_compliant_excluding_holdout": "D",
+      "cheapest_ignoring_grade_and_duty": "D"
+    },
+    {
+      "rfq_line": 8,
+      "description": "Hex bolt M16 x 60, grade 8.8, HDG, with nut and 2 washers",
+      "required_grade": "8.8",
+      "quantity": 1500,
+      "unit": "pcs",
+      "offers": {
+        "A": {
+          "aed_per_unit": 2.1,
+          "landed_aed_per_unit": 2.1,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 2.1,
+          "landed_aed_per_unit": 2.1,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 2.02,
+          "landed_aed_per_unit": 2.12,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 2.04,
+          "landed_aed_per_unit": 2.04,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "D",
+      "cheapest_compliant_excluding_holdout": "D",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 9,
+      "description": "Zinc-rich epoxy primer, 75 micron DFT",
+      "required_grade": "-",
+      "quantity": 400,
+      "unit": "L",
+      "offers": {
+        "A": {
+          "aed_per_unit": 27.5,
+          "landed_aed_per_unit": 27.5,
+          "compliant": true
+        },
+        "B": {
+          "aed_per_unit": 29.0,
+          "landed_aed_per_unit": 29.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 25.71,
+          "landed_aed_per_unit": 27.0,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 27.16,
+          "landed_aed_per_unit": 27.16,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "C",
+      "cheapest_compliant_excluding_holdout": "C",
+      "cheapest_ignoring_grade_and_duty": "C"
+    },
+    {
+      "rfq_line": 10,
+      "description": "Polyurethane topcoat, RAL 7035",
+      "required_grade": "-",
+      "quantity": 300,
+      "unit": "L",
+      "offers": {
+        "A": {
+          "aed_per_unit": 34.0,
+          "landed_aed_per_unit": 34.0,
+          "compliant": true
+        },
+        "C": {
+          "aed_per_unit": 33.05,
+          "landed_aed_per_unit": 34.7,
+          "compliant": true
+        },
+        "D": {
+          "aed_per_unit": 33.95,
+          "landed_aed_per_unit": 33.95,
+          "compliant": true
+        }
+      },
+      "cheapest_compliant": "D",
+      "cheapest_compliant_excluding_holdout": "D",
+      "cheapest_ignoring_grade_and_duty": "C"
+    }
+  ],
+  "flags": [
+    {
+      "supplier": "B",
+      "rfq_line": 10,
+      "type": "missing_item"
+    },
+    {
+      "supplier": "B",
+      "rfq_line": 4,
+      "type": "arithmetic_error",
+      "printed": 35450.0,
+      "correct": 34550.0
+    },
+    {
+      "supplier": "B",
+      "type": "vat_inclusive_prices"
+    },
+    {
+      "supplier": "C",
+      "rfq_line": 3,
+      "type": "grade_mismatch",
+      "required": "S275JR",
+      "offered": "S235JR"
+    },
+    {
+      "supplier": "C",
+      "type": "short_validity",
+      "days": 10
+    },
+    {
+      "supplier": "C",
+      "type": "foreign_currency",
+      "currency": "USD"
+    },
+    {
+      "supplier": "C",
+      "type": "landed_cost_excludes_duty_and_import_vat"
+    },
+    {
+      "supplier": "D",
+      "rfq_line": 5,
+      "type": "longer_lead_time",
+      "lead_time": "6 weeks"
+    },
+    {
+      "supplier": "E",
+      "rfq_line": 7,
+      "type": "missing_item"
+    },
+    {
+      "supplier": "E",
+      "rfq_line": 8,
+      "type": "missing_item"
+    },
+    {
+      "supplier": "E",
+      "rfq_line": 9,
+      "type": "missing_item"
+    },
+    {
+      "supplier": "E",
+      "rfq_line": 10,
+      "type": "missing_item"
+    },
+    {
+      "supplier": "E",
+      "type": "short_validity",
+      "days": 7
+    }
+  ]
+}

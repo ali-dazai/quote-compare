@@ -1,0 +1,14 @@
+[server]
+headless = true
+address = "localhost"
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1F3864"

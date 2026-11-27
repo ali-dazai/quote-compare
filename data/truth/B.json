@@ -1,0 +1,135 @@
+{
+  "id": "B",
+  "supplier": "Sandstone Metal Supplies LLC",
+  "file": "quotes/B_sandstone.pdf",
+  "quote_ref": "SMS-2611-093",
+  "quote_date": "2026-11-19",
+  "currency": "AED",
+  "vat_treatment": "included",
+  "discount_pct": 0,
+  "validity_days": 14,
+  "delivery": "3 weeks",
+  "payment_terms": "30 days from invoice",
+  "incoterm": "Ex-warehouse Al Quoz",
+  "notes": [
+    "All prices inclusive of 5% VAT.",
+    "Item 10 (topcoat) not in our range."
+  ],
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "MS Plate S355JR 10mm 2500x6000",
+      "grade": "S355JR",
+      "quantity": 12000,
+      "unit": "kg",
+      "unit_price": 3.234,
+      "line_total_printed": 38808.0,
+      "line_total_correct": 38808.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 2,
+      "description": "MS Plate S355JR 20mm 2500x6000",
+      "grade": "S355JR",
+      "quantity": 8000,
+      "unit": "kg",
+      "unit_price": 3.297,
+      "line_total_printed": 26376.0,
+      "line_total_correct": 26376.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300 S275JR x 12M",
+      "grade": "S275JR",
+      "quantity": 15000,
+      "unit": "kg",
+      "unit_price": 3.213,
+      "line_total_printed": 48195.0,
+      "line_total_correct": 48195.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200 S355JR x 12M",
+      "grade": "S355JR",
+      "quantity": 10000,
+      "unit": "kg",
+      "unit_price": 3.455,
+      "line_total_printed": 35450.0,
+      "line_total_correct": 34550.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150x100x6 S355J2H x 12M",
+      "grade": "S355J2H",
+      "quantity": 4000,
+      "unit": "kg",
+      "unit_price": 4.043,
+      "line_total_printed": 16172.0,
+      "line_total_correct": 16172.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 6,
+      "description": "Angle 75x75x8 S275JR x 6M",
+      "grade": "S275JR",
+      "quantity": 3000,
+      "unit": "kg",
+      "unit_price": 3.192,
+      "line_total_printed": 9576.0,
+      "line_total_correct": 9576.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 0.001
+    },
+    {
+      "rfq_line": 7,
+      "description": "HDG Bolt M20x80 8.8 c/w nut + 2 washers",
+      "grade": "8.8",
+      "quantity": 2000,
+      "unit": "pcs",
+      "unit_price": 3.465,
+      "line_total_printed": 6930.0,
+      "line_total_correct": 6930.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 8,
+      "description": "HDG Bolt M16x60 8.8 c/w nut + 2 washers",
+      "grade": "8.8",
+      "quantity": 1500,
+      "unit": "pcs",
+      "unit_price": 2.205,
+      "line_total_printed": 3307.5,
+      "line_total_correct": 3307.5,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 9,
+      "description": "Zinc rich epoxy primer",
+      "grade": "-",
+      "quantity": 400,
+      "unit": "ltr",
+      "unit_price": 30.45,
+      "line_total_printed": 12180.0,
+      "line_total_correct": 12180.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    }
+  ],
+  "printed_totals": {
+    "subtotal": 196994.5,
+    "discount": 0.0,
+    "net": 196994.5,
+    "vat": 0.0,
+    "grand_total": 196994.5
+  }
+}

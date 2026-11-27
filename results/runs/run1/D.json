@@ -1,0 +1,424 @@
+{
+  "supplier": {
+    "value": "FALCON RIDGE INDUSTRIAL SUPPLIES L.L.C.",
+    "source_text": "FALCON RIDGE INDUSTRIAL SUPPLIES L.L.C."
+  },
+  "quote_ref": {
+    "value": "FR/2026/1187",
+    "source_text": "FR/2026/1187"
+  },
+  "quote_date": {
+    "value": "2026-11-20",
+    "source_text": "20.11.2026"
+  },
+  "currency": {
+    "value": "AED",
+    "source_text": "Grand Total AED"
+  },
+  "vat_treatment": {
+    "value": "excluded",
+    "source_text": "prices in UAE Dirhams excluding VAT"
+  },
+  "discount_pct": {
+    "value": 3,
+    "source_text": "Less special discount 3%"
+  },
+  "validity_days": {
+    "value": 21,
+    "source_text": "Validity: 21 days"
+  },
+  "incoterm": {
+    "value": "Delivered to site, Jebel Ali",
+    "source_text": "Delivered to site, Jebel Ali"
+  },
+  "delivery": {
+    "value": "ex-stock, within 1 week, except item 5 (RHS) 6 weeks",
+    "source_text": "ex-stock, within 1 week, except item 5 (RHS) 6 weeks"
+  },
+  "payment_terms": {
+    "value": "45 days",
+    "source_text": "Payment: 45 days."
+  },
+  "lines": [
+    {
+      "rfq_line": {
+        "value": 1,
+        "source_text": "1"
+      },
+      "description": {
+        "value": "Plate 10mm S355JR (2500x6000)",
+        "source_text": "Plate 10mm S355JR (2500x6000)"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 12,
+        "source_text": "12"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3200.0,
+        "source_text": "3,200.00"
+      },
+      "line_total_printed": {
+        "value": 38400.0,
+        "source_text": "38,400.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 2,
+        "source_text": "2"
+      },
+      "description": {
+        "value": "Plate 20mm S355JR (2500x6000)",
+        "source_text": "Plate 20mm S355JR (2500x6000)"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 8,
+        "source_text": "8"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3260.0,
+        "source_text": "3,260.00"
+      },
+      "line_total_printed": {
+        "value": 26080.0,
+        "source_text": "26,080.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 3,
+        "source_text": "3"
+      },
+      "description": {
+        "value": "IPE 300 S275JR 12m",
+        "source_text": "IPE 300 S275JR 12m"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 15,
+        "source_text": "15"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3080.0,
+        "source_text": "3,080.00"
+      },
+      "line_total_printed": {
+        "value": 46200.0,
+        "source_text": "46,200.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 4,
+        "source_text": "4"
+      },
+      "description": {
+        "value": "HEA 200 S355JR 12m",
+        "source_text": "HEA 200 S355JR 12m"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 10,
+        "source_text": "10"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3350.0,
+        "source_text": "3,350.00"
+      },
+      "line_total_printed": {
+        "value": 33500.0,
+        "source_text": "33,500.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 5,
+        "source_text": "5"
+      },
+      "description": {
+        "value": "RHS 150x100x6 S355J2H 12m",
+        "source_text": "RHS 150x100x6 S355J2H 12m"
+      },
+      "grade": {
+        "value": "S355J2H",
+        "source_text": "S355J2H"
+      },
+      "quantity": {
+        "value": 4,
+        "source_text": "4"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3950.0,
+        "source_text": "3,950.00"
+      },
+      "line_total_printed": {
+        "value": 15800.0,
+        "source_text": "15,800.00"
+      },
+      "lead_time": {
+        "value": "6 weeks",
+        "source_text": "except item 5 (RHS) 6 weeks"
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 6,
+        "source_text": "6"
+      },
+      "description": {
+        "value": "Angle 75x75x8 S275JR 6m",
+        "source_text": "Angle 75x75x8 S275JR 6m"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 3,
+        "source_text": "3"
+      },
+      "unit": {
+        "value": "MT",
+        "source_text": "MT"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 3150.0,
+        "source_text": "3,150.00"
+      },
+      "line_total_printed": {
+        "value": 9450.0,
+        "source_text": "9,450.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 7,
+        "source_text": "7"
+      },
+      "description": {
+        "value": "Bolt set M20x80 8.8 HDG (box of 50)",
+        "source_text": "Bolt set M20x80 8.8 HDG (box of 50)"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 40,
+        "source_text": "40"
+      },
+      "unit": {
+        "value": "box",
+        "source_text": "box"
+      },
+      "pack_size": {
+        "value": 50,
+        "source_text": "box of 50"
+      },
+      "unit_price": {
+        "value": 160.0,
+        "source_text": "160.00"
+      },
+      "line_total_printed": {
+        "value": 6400.0,
+        "source_text": "6,400.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 8,
+        "source_text": "8"
+      },
+      "description": {
+        "value": "Bolt set M16x60 8.8 HDG (box of 50)",
+        "source_text": "Bolt set M16x60 8.8 HDG (box of 50)"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 30,
+        "source_text": "30"
+      },
+      "unit": {
+        "value": "box",
+        "source_text": "box"
+      },
+      "pack_size": {
+        "value": 50,
+        "source_text": "box of 50"
+      },
+      "unit_price": {
+        "value": 105.0,
+        "source_text": "105.00"
+      },
+      "line_total_printed": {
+        "value": 3150.0,
+        "source_text": "3,150.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 9,
+        "source_text": "9"
+      },
+      "description": {
+        "value": "Zinc rich epoxy primer (20 L drum)",
+        "source_text": "Zinc rich epoxy primer (20 L drum)"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": null
+      },
+      "quantity": {
+        "value": 20,
+        "source_text": "20"
+      },
+      "unit": {
+        "value": "drum",
+        "source_text": "drum"
+      },
+      "pack_size": {
+        "value": 20,
+        "source_text": "20 L drum"
+      },
+      "unit_price": {
+        "value": 560.0,
+        "source_text": "560.00"
+      },
+      "line_total_printed": {
+        "value": 11200.0,
+        "source_text": "11,200.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 10,
+        "source_text": "10"
+      },
+      "description": {
+        "value": "PU topcoat RAL 7035 (20 L drum)",
+        "source_text": "PU topcoat RAL 7035 (20 L drum)"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": null
+      },
+      "quantity": {
+        "value": 15,
+        "source_text": "15"
+      },
+      "unit": {
+        "value": "drum",
+        "source_text": "drum"
+      },
+      "pack_size": {
+        "value": 20,
+        "source_text": "20 L drum"
+      },
+      "unit_price": {
+        "value": 700.0,
+        "source_text": "700.00"
+      },
+      "line_total_printed": {
+        "value": 10500.0,
+        "source_text": "10,500.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "E",
+  "supplier": "Meridian Steel & Coatings Trading LLC",
+  "file": "holdout/E_meridian_email.txt",
+  "quote_ref": "MSC-Q-7719",
+  "quote_date": "2026-11-21",
+  "currency": "AED",
+  "vat_treatment": "excluded",
+  "discount_pct": 0,
+  "validity_days": 7,
+  "delivery": "4 weeks",
+  "payment_terms": "45 days",
+  "incoterm": "Delivered to site, Jebel Ali",
+  "notes": [
+    "Bolts and paint not in our scope."
+  ],
+  "lines": [
+    {
+      "rfq_line": 1,
+      "description": "Steel plate 10 mm, 2500 x 6000 mm",
+      "grade": "S355JR",
+      "quantity": 12,
+      "unit": "MT",
+      "unit_price": 3120,
+      "line_total_printed": null,
+      "line_total_correct": 37440.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 2,
+      "description": "Steel plate 20 mm, 2500 x 6000 mm",
+      "grade": "S355JR",
+      "quantity": 8,
+      "unit": "MT",
+      "unit_price": 3180,
+      "line_total_printed": null,
+      "line_total_correct": 25440.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 3,
+      "description": "IPE 300 beam, 12 m lengths",
+      "grade": "S275JR",
+      "quantity": 15,
+      "unit": "MT",
+      "unit_price": 3020,
+      "line_total_printed": null,
+      "line_total_correct": 45300.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 4,
+      "description": "HEA 200 column, 12 m lengths",
+      "grade": "S355JR",
+      "quantity": 10,
+      "unit": "MT",
+      "unit_price": 3280,
+      "line_total_printed": null,
+      "line_total_correct": 32800.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 5,
+      "description": "RHS 150 x 100 x 6 mm, 12 m lengths",
+      "grade": "S355J2H",
+      "quantity": 4,
+      "unit": "MT",
+      "unit_price": 3880,
+      "line_total_printed": null,
+      "line_total_correct": 15520.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    },
+    {
+      "rfq_line": 6,
+      "description": "Equal angle L 75 x 75 x 8 mm, 6 m lengths",
+      "grade": "S275JR",
+      "quantity": 3,
+      "unit": "MT",
+      "unit_price": 3080,
+      "line_total_printed": null,
+      "line_total_correct": 9240.0,
+      "lead_time": null,
+      "rfq_units_per_quoted_unit": 1
+    }
+  ],
+  "printed_totals": {
+    "subtotal": 165740.0,
+    "discount": 0.0,
+    "net": 165740.0,
+    "vat": 8287.0,
+    "grand_total": 174027.0
+  }
+}

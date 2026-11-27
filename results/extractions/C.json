@@ -1,0 +1,424 @@
+{
+  "supplier": {
+    "value": "DELMAR STEEL EXPORTS PVT LTD",
+    "source_text": "DELMAR STEEL EXPORTS PVT LTD"
+  },
+  "quote_ref": {
+    "value": "DSE/EXP/2026/0815",
+    "source_text": "DSE/EXP/2026/0815"
+  },
+  "quote_date": {
+    "value": "2026-11-17",
+    "source_text": "November 17, 2026"
+  },
+  "currency": {
+    "value": "USD",
+    "source_text": "Currency: USD"
+  },
+  "vat_treatment": {
+    "value": "not_applicable",
+    "source_text": "Customs duty and import VAT for buyer's account."
+  },
+  "discount_pct": {
+    "value": 0,
+    "source_text": null
+  },
+  "validity_days": {
+    "value": 10,
+    "source_text": "Offer valid for 10 days."
+  },
+  "incoterm": {
+    "value": "CIF Jebel Ali",
+    "source_text": "CIF Jebel Ali"
+  },
+  "delivery": {
+    "value": "6-8 weeks from receipt of advance payment",
+    "source_text": "6-8 weeks from receipt of advance payment"
+  },
+  "payment_terms": {
+    "value": "30% advance by TT, 70% against copy of bill of lading",
+    "source_text": "30% advance by TT, 70% against copy of bill of lading"
+  },
+  "lines": [
+    {
+      "rfq_line": {
+        "value": 1,
+        "source_text": "1 HR plate S355JR, 10 x 2500 x 6000"
+      },
+      "description": {
+        "value": "HR plate S355JR, 10 x 2500 x 6000",
+        "source_text": "HR plate S355JR, 10 x 2500 x 6000"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 12,
+        "source_text": "12 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "12 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 830.0,
+        "source_text": "830.00"
+      },
+      "line_total_printed": {
+        "value": 9960.0,
+        "source_text": "9,960.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 2,
+        "source_text": "2 HR plate S355JR, 20 x 2500 x 6000"
+      },
+      "description": {
+        "value": "HR plate S355JR, 20 x 2500 x 6000",
+        "source_text": "HR plate S355JR, 20 x 2500 x 6000"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 8,
+        "source_text": "8 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "8 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 845.0,
+        "source_text": "845.00"
+      },
+      "line_total_printed": {
+        "value": 6760.0,
+        "source_text": "6,760.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 3,
+        "source_text": "3 IPE 300, 12 m"
+      },
+      "description": {
+        "value": "IPE 300, 12 m",
+        "source_text": "IPE 300, 12 m"
+      },
+      "grade": {
+        "value": "S235JR",
+        "source_text": "S235JR"
+      },
+      "quantity": {
+        "value": 15,
+        "source_text": "15 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "15 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 800.0,
+        "source_text": "800.00"
+      },
+      "line_total_printed": {
+        "value": 12000.0,
+        "source_text": "12,000.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 4,
+        "source_text": "4 HEA 200, 12 m"
+      },
+      "description": {
+        "value": "HEA 200, 12 m",
+        "source_text": "HEA 200, 12 m"
+      },
+      "grade": {
+        "value": "S355JR",
+        "source_text": "S355JR"
+      },
+      "quantity": {
+        "value": 10,
+        "source_text": "10 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "10 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 880.0,
+        "source_text": "880.00"
+      },
+      "line_total_printed": {
+        "value": 8800.0,
+        "source_text": "8,800.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 5,
+        "source_text": "5 RHS 150x100x6, 12 m"
+      },
+      "description": {
+        "value": "RHS 150x100x6, 12 m",
+        "source_text": "RHS 150x100x6, 12 m"
+      },
+      "grade": {
+        "value": "S355J2H",
+        "source_text": "S355J2H"
+      },
+      "quantity": {
+        "value": 4,
+        "source_text": "4 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "4 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 1020.0,
+        "source_text": "1,020.00"
+      },
+      "line_total_printed": {
+        "value": 4080.0,
+        "source_text": "4,080.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 6,
+        "source_text": "6 Angle 75x75x8, 6 m"
+      },
+      "description": {
+        "value": "Angle 75x75x8, 6 m",
+        "source_text": "Angle 75x75x8, 6 m"
+      },
+      "grade": {
+        "value": "S275JR",
+        "source_text": "S275JR"
+      },
+      "quantity": {
+        "value": 3,
+        "source_text": "3 t"
+      },
+      "unit": {
+        "value": "t",
+        "source_text": "3 t"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 815.0,
+        "source_text": "815.00"
+      },
+      "line_total_printed": {
+        "value": 2445.0,
+        "source_text": "2,445.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 7,
+        "source_text": "7 Bolt M20x80 gr 8.8 HDG + nut + 2 washers"
+      },
+      "description": {
+        "value": "Bolt M20x80 gr 8.8 HDG + nut + 2 washers",
+        "source_text": "Bolt M20x80 gr 8.8 HDG + nut + 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 2000,
+        "source_text": "2,000 pcs"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "2,000 pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 0.86,
+        "source_text": "0.86"
+      },
+      "line_total_printed": {
+        "value": 1720.0,
+        "source_text": "1,720.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 8,
+        "source_text": "8 Bolt M16x60 gr 8.8 HDG + nut + 2 washers"
+      },
+      "description": {
+        "value": "Bolt M16x60 gr 8.8 HDG + nut + 2 washers",
+        "source_text": "Bolt M16x60 gr 8.8 HDG + nut + 2 washers"
+      },
+      "grade": {
+        "value": "8.8",
+        "source_text": "8.8"
+      },
+      "quantity": {
+        "value": 1500,
+        "source_text": "1,500 pcs"
+      },
+      "unit": {
+        "value": "pcs",
+        "source_text": "1,500 pcs"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 0.55,
+        "source_text": "0.55"
+      },
+      "line_total_printed": {
+        "value": 825.0,
+        "source_text": "825.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 9,
+        "source_text": "9 Epoxy zinc-rich primer"
+      },
+      "description": {
+        "value": "Epoxy zinc-rich primer",
+        "source_text": "Epoxy zinc-rich primer"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": "-"
+      },
+      "quantity": {
+        "value": 400,
+        "source_text": "400 L"
+      },
+      "unit": {
+        "value": "L",
+        "source_text": "400 L"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 7.0,
+        "source_text": "7.00"
+      },
+      "line_total_printed": {
+        "value": 2800.0,
+        "source_text": "2,800.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    },
+    {
+      "rfq_line": {
+        "value": 10,
+        "source_text": "10 PU topcoat RAL 7035"
+      },
+      "description": {
+        "value": "PU topcoat RAL 7035",
+        "source_text": "PU topcoat RAL 7035"
+      },
+      "grade": {
+        "value": "-",
+        "source_text": "-"
+      },
+      "quantity": {
+        "value": 300,
+        "source_text": "300 L"
+      },
+      "unit": {
+        "value": "L",
+        "source_text": "300 L"
+      },
+      "pack_size": {
+        "value": null,
+        "source_text": null
+      },
+      "unit_price": {
+        "value": 9.0,
+        "source_text": "9.00"
+      },
+      "line_total_printed": {
+        "value": 2700.0,
+        "source_text": "2,700.00"
+      },
+      "lead_time": {
+        "value": null,
+        "source_text": null
+      }
+    }
+  ]
+}

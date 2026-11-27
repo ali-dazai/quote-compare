@@ -1,0 +1,93 @@
+{
+  "model": "anthropic/claude-sonnet-5.5",
+  "prompt_version": 1,
+  "dev_A_to_D": {
+    "quotes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": 301,
+    "fields": 301,
+    "accuracy_pct": 100.0
+  },
+  "holdout_E": {
+    "quotes": [
+      "E"
+    ],
+    "correct": 49,
+    "fields": 49,
+    "accuracy_pct": 100.0
+  },
+  "all": {
+    "quotes": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correct": 350,
+    "fields": 350,
+    "accuracy_pct": 100.0
+  },
+  "end_to_end": {
+    "winners_matching_answer_key": 10,
+    "lines": 10,
+    "flags_matching_answer_key": true
+  },
+  "per_quote": {
+    "A": {
+      "fields": 77,
+      "correct": 77,
+      "errors": [],
+      "doc_kind": "pdf",
+      "source_check": {
+        "verified": 79
+      },
+      "accuracy_pct": 100.0
+    },
+    "B": {
+      "fields": 70,
+      "correct": 70,
+      "errors": [],
+      "doc_kind": "pdf",
+      "source_check": {
+        "verified": 71
+      },
+      "accuracy_pct": 100.0
+    },
+    "C": {
+      "fields": 77,
+      "correct": 77,
+      "errors": [],
+      "doc_kind": "pdf",
+      "source_check": {
+        "verified": 79
+      },
+      "accuracy_pct": 100.0
+    },
+    "D": {
+      "fields": 77,
+      "correct": 77,
+      "errors": [],
+      "doc_kind": "scan",
+      "source_check": {
+        "verified": 81,
+        "not_found": 2
+      },
+      "accuracy_pct": 100.0
+    },
+    "E": {
+      "fields": 49,
+      "correct": 49,
+      "errors": [],
+      "doc_kind": "text",
+      "source_check": {
+        "verified": 45
+      },
+      "accuracy_pct": 100.0
+    }
+  }
+}

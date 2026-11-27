@@ -1,0 +1,24 @@
+From: sales@meridian-steel.example
+To: procurement@buyer.example
+Date: Sat, 21 Nov 2026 10:42 +0400
+Subject: RE: RFQ-PR3-118 structural steel - our quote MSC-Q-7719
+
+Dear Procurement team,
+
+Thanks for the enquiry. Please find our best rates below, AED per MT, excluding VAT:
+
+- 10mm S355JR plate (12 MT): 3,120.00
+- 20mm S355JR plate (8 MT): 3,180.00
+- IPE300 S275JR (15 MT): 3,020.00
+- HEA200 S355JR (10 MT): 3,280.00
+- RHS 150x100x6 S355J2H (4 MT): 3,880.00
+- L75x75x8 S275JR (3 MT): 3,080.00
+
+Bolts and paint not in our scope, sorry.
+
+Delivery 4 weeks to your yard in Jebel Ali. Payment 45 days. Offer valid 7 days as mill prices are moving.
+MTCs 3.1 with every delivery.
+
+Best regards,
+Sales, Meridian Steel & Coatings Trading LLC
+(SAMPLE DOCUMENT - FICTIONAL COMPANY. Names, references and prices are invented for a software demo.)
